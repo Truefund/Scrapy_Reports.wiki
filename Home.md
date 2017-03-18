@@ -1,6 +1,7 @@
-每个spider输出的字典格式：
+## 每个spider输出的字典格式：
 
  yield {
+
      'url': response.url,     #文章的url（这个在db里面作为唯一key）`
      'crawler': cls.name,     #爬虫的代号`
      'title': title,          #文章的名称`
